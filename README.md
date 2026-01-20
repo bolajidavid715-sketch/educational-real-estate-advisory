@@ -1,1 +1,1 @@
-# Educational Real Estate Advisory
+Create a facility platform with property acquisition, lease negotiation, space planning, and portfolio management for educational real estate advisory firms. Clarity smart contract manages educational facility properties with acquisition tracking, lease agreement negotiation workflows, department space allocation planning, and portfolio performance metrics. The system records property valuations, annual occupancy rates, maintenance reserves, and lease terms enabling educational institutions to make data-driven facility decisions.
